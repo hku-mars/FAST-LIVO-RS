@@ -7,7 +7,7 @@
   </p>
   <p><a href="#highlights"><img src="./assets/fast-livo-rs-mark.svg" width="62" height="62" alt="FAST-LIVO-RS logo"></a></p>
   <p>
-    <a href="#highlights"><img src="./assets/badge-project.svg" alt="Project overview" height="28"></a>
+    <a href="https://haodazhu.com/projects/fast-livo-rs/"><img src="./assets/badge-project.svg" alt="Project overview" height="28"></a>
     <a href="./paper/FAST-LIVO-RS.pdf"><img src="./assets/badge-paper.svg" alt="Accepted author manuscript PDF" height="28"></a>
     <a href="https://doi.org/10.1109/LRA.2026.3747596"><img src="./assets/badge-ieee.svg" alt="IEEE Xplore publication" height="28"></a>
   </p>
