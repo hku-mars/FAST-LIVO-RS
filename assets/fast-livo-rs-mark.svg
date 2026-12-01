@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="62" viewBox="0 0 62 62" role="img" aria-labelledby="title desc">
+  <title id="title">FAST-LIVO-RS</title>
+  <desc id="desc">A camera with staggered image rows and LiDAR points, representing row-time sensor fusion.</desc>
+  <rect width="62" height="62" rx="14" fill="#163c55"/>
+  <g fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 22h9l4-6h13l4 6h10v27H11z"/>
+    <path d="M23 29h15M25 35h15M27 41h15" stroke="#67d5cf"/>
+  </g>
+  <g fill="#f2ba5f">
+    <circle cx="12" cy="13" r="2"/>
+    <circle cx="18" cy="10" r="2"/>
+    <circle cx="46" cy="13" r="2"/>
+    <circle cx="52" cy="17" r="2"/>
+  </g>
+</svg>

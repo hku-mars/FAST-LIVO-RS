@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28" role="img" aria-labelledby="title">
+  <title id="title">FAST-LIVO-RS demonstration MP4</title>
+  <defs><clipPath id="badge"><rect width="118" height="28" rx="4"/></clipPath></defs>
+  <g clip-path="url(#badge)">
+    <path fill="#505358" d="M0 0h74v28H0z"/>
+    <path fill="#28746f" d="M74 0h44v28H74z"/>
+  </g>
+  <path fill="#fff" d="M11 7l11 7-11 7z"/>
+  <g fill="#fff" font-family="Verdana, Geneva, sans-serif" font-size="13">
+    <text x="28" y="18.5">Demo</text>
+    <text x="96" y="18.5" text-anchor="middle">MP4</text>
+  </g>
+</svg>

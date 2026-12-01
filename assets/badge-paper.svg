@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="28" viewBox="0 0 106 28" role="img" aria-labelledby="title">
+  <title id="title">FAST-LIVO-RS accepted author manuscript PDF</title>
+  <defs><clipPath id="badge"><rect width="106" height="28" rx="4"/></clipPath></defs>
+  <g clip-path="url(#badge)">
+    <path fill="#505358" d="M0 0h64v28H0z"/>
+    <path fill="#a33034" d="M64 0h42v28H64z"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 7h6.5L21 11.5V21H10zM16 7v5h5M12.8 15.3h5.3M12.8 18h5.3"/>
+  </g>
+  <g fill="#fff" font-family="Verdana, Geneva, sans-serif" font-size="13">
+    <text x="27" y="18.5">Paper</text>
+    <text x="85" y="18.5" text-anchor="middle">PDF</text>
+  </g>
+</svg>
