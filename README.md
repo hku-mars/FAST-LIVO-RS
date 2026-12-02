@@ -10,6 +10,9 @@
     <a href="https://haodazhu.com/projects/fast-livo-rs/"><img src="./assets/badge-project.svg" alt="Project overview" height="28"></a>
     <a href="./paper/FAST-LIVO-RS.pdf"><img src="./assets/badge-paper.svg" alt="Accepted author manuscript PDF" height="28"></a>
     <a href="https://doi.org/10.1109/LRA.2026.3747596"><img src="./assets/badge-ieee.svg" alt="IEEE Xplore publication" height="28"></a>
+    <a href="https://arxiv.org/abs/2611.40722"><img src="./assets/badge-arxiv.svg" alt="arXiv: 2611.40722" height="28"></a>
+    <a href="https://www.youtube.com/watch?v=Ypafai8EIiM"><img src="./assets/badge-youtube.svg" alt="YouTube: FAST-LIVO-RS project film" height="28"></a>
+    <a href="https://b23.tv/BK7v7yv"><img src="./assets/badge-bilibili.svg" alt="Bilibili: FAST-LIVO-RS project film" height="28"></a>
   </p>
 </div>
 
