@@ -22,19 +22,11 @@ jobs:
         with:
           debug-only: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
           days-before-issue-stale: 14
-          days-before-issue-close: 3
+          days-before-issue-close: 0
           days-before-pr-stale: -1
           days-before-pr-close: -1
           remove-pr-stale-when-updated: false
           stale-issue-label: stale
           exempt-issue-labels: 'pinned,keep,enhancement'
           remove-stale-when-updated: true
-          stale-issue-message: >-
-            This issue has had no activity for 14 days. If you still need help
-            or have an update, please comment within 3 days to keep it open.
-            Otherwise, it will be closed automatically.
-          close-issue-message: >-
-            Closing this issue after 3 more days without activity.
-            If the problem persists, please comment with any new details
-            and ask us to reopen it.
           close-issue-reason: not_planned
